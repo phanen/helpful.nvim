@@ -53,7 +53,7 @@ local function load_data()
 
   data = {}
   for line in f:lines() do
-    local parts = split_vim_style(line, '\x07')
+    local parts = split_vim_style(line, '\a')
     if #parts >= 1 then
       local main_tag = parts[1]
       for i = 2, #parts do
